@@ -1,0 +1,7 @@
+[core]
+    remote = s3remote
+['remote "s3remote"']
+    url = s3://dvc-proj-803628760199
+    region = us-east-1
+['remote "fuentelocal"']
+    url = /tmp/dvcstore
